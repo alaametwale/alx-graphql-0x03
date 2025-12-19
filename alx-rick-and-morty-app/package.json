@@ -1,0 +1,6 @@
+{
+  "name": "alx-rick-and-morty-app",
+  "scripts": {
+    "dev": "next dev"
+  }
+}
